@@ -2,7 +2,7 @@
 
 Static landing page for **APEXEDITOR**, a local Windows toolkit for Apex Legends.
 
-- **Live site:** https://kerubim-code.github.io/
+- **Live site:** https://apexeditor.pages.dev/ (backup: https://kerubim-code.github.io/)
 - **App repo:** https://github.com/kerubim-code/Apexeditor
 - **Downloads:** https://github.com/kerubim-code/Apexeditor/releases
 
@@ -16,7 +16,7 @@ Fonts are loaded from Google Fonts (Rajdhani + Inter) with system fallbacks.
 ```
 .
 ├── index.html              # Landing page (all sections)
-├── 404.html                # Custom GitHub Pages 404
+├── 404.html                # Custom 404 page
 ├── robots.txt
 ├── sitemap.xml
 ├── .nojekyll               # Tells GitHub Pages to skip Jekyll
@@ -55,7 +55,7 @@ Then open http://localhost:8080.
 - **Version details:** v2.1, 8.3 MB, Nov 2026 appear in the hero, download panel, FAQ and
   the JSON-LD block in `<head>`. Keep them in sync when releasing.
 - **SEO URLs:** canonical, Open Graph, Twitter, sitemap and robots currently use
-  `https://kerubim-code.github.io/`. Update them all if a custom domain is added.
+  `https://apexeditor.pages.dev/`. Update them all if a custom domain is added.
 - **Cache busting:** CSS is linked as `style.css?v=2`. Bump that number after editing
   the stylesheet so returning visitors get the new file immediately.
 
