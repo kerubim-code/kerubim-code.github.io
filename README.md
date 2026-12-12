@@ -56,6 +56,8 @@ Then open http://localhost:8080.
   the JSON-LD block in `<head>`. Keep them in sync when releasing.
 - **SEO URLs:** canonical, Open Graph, Twitter, sitemap and robots currently use
   `https://kerubim-code.github.io/`. Update them all if a custom domain is added.
+- **Cache busting:** CSS is linked as `style.css?v=2`. Bump that number after editing
+  the stylesheet so returning visitors get the new file immediately.
 
 ## Deployment
 
