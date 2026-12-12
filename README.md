@@ -61,7 +61,20 @@ Then open http://localhost:8080.
 
 ## Deployment
 
-The site is deployed with **GitHub Pages** from the `main` branch, repository root.
+The site is deployed on **Cloudflare Pages** (primary) and **GitHub Pages** (backup), both
+from the `main` branch, repository root.
+
+### Cloudflare Pages (primary)
+
+- Live URL: <https://apexeditor.pages.dev>
+- Cloudflare Dashboard → **Workers & Pages** → project **apexeditor** (account
+  `18fd5d8f6828ab913cc12fe01f207d3d`).
+- Connected to GitHub repo `kerubim-code/kerubim-code.github.io`, branch `main`,
+  framework preset **None**, build command **empty**, output directory **`/`**.
+- Every push to `main` triggers an automatic build and deploy (about one minute).
+  Other branches and pull requests get their own preview URLs.
+
+### GitHub Pages (backup)
 
 1. Push to `main`.
 2. GitHub → repo **Settings → Pages** → Source: **Deploy from a branch** → `main` / `(root)`.
